@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.png" alt="Mini E-commerce API" width="100%"></p>
+<p align="center"><img src="docs/banner.png?v=dark" alt="Mini E-commerce API" width="100%"></p>
 
 <p align="center"><a href="https://github.com/nyczindev/mini-ecommerce-api/actions/workflows/tests.yml"><img alt="tests" src="https://github.com/nyczindev/mini-ecommerce-api/actions/workflows/tests.yml/badge.svg?branch=main"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a></p>
 
