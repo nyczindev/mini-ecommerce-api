@@ -2,10 +2,6 @@
 
 Formato baseado em Keep a Changelog. Versões publicadas no GitHub Releases.
 
-## [1.0.1] - 2026-12-25
-
-- Banner atualizado no padrão gradiente teal (`docs/banner.png` e `docs/banner.svg`) e social preview do repositório.
-
 ## [1.0.0] - 2026-12-25
 
 - Primeira versão: auth com hash PBKDF2, catálogo, carrinho por usuário,
