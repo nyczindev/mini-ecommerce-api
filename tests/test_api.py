@@ -51,6 +51,13 @@ def test_checkout_carrinho_vazio():
     h = auth("fabi@exemplo.com")
     assert c.post("/checkout", json={"cartao_teste":"4242424242424242"}, headers=h).status_code == 400
 
+def test_token_invalido_e_rejeitado():
+    assert c.get("/carrinho", headers={"Authorization":"Bearer token-invalido"}).status_code == 401
+
+def test_quantidade_invalida_e_rejeitada():
+    h = auth("gabi@exemplo.com")
+    assert c.post("/carrinho/itens", json={"produto_id":1,"quantidade":0}, headers=h).status_code == 422
+
 def test_vitrine_html():
     r = c.get("/")
     assert r.status_code == 200 and "Mini E-commerce" in r.text
