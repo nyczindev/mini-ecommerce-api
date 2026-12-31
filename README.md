@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.png?v=dark" alt="Mini E-commerce API" width="100%"></p>
+<p align="center"><img src="docs/banner.png" alt="Mini E-commerce API" width="100%"></p>
 
 <p align="center"><a href="https://github.com/nyczindev/mini-ecommerce-api/actions/workflows/tests.yml"><img alt="tests" src="https://github.com/nyczindev/mini-ecommerce-api/actions/workflows/tests.yml/badge.svg?branch=main"></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a></p>
 
@@ -29,7 +29,7 @@ fluxo inteiro, pequeno o bastante para ler de ponta a ponta.
   `emails_simulados`, nada é enviado)
 - 📦 `GET /pedidos` — histórico de pedidos do usuário
 - 🖥️ `GET /` — vitrine HTML do catálogo; `GET /health` — health check
-- ✅ 8 testes automatizados cobrindo auth, estoque, checkout aprovado
+- ✅ 10 testes automatizados cobrindo auth, estoque, checkout aprovado
   e recusado; CI em Python 3.10 e 3.12
 
 ## Como rodar
@@ -67,7 +67,7 @@ curl -s -X POST localhost:8000/checkout \
 
 ```bash
 pip install -r requirements-dev.txt
-python -m pytest -q   # 8 testes
+python -m pytest -q   # 10 testes
 ```
 
 ## Tecnologias
@@ -85,3 +85,9 @@ exemplo. Nada aqui processa dinheiro de verdade.
 
 - **v1.0.0** — primeira versão: auth, catálogo, carrinho, pedidos,
   checkout e e-mail simulados, vitrine, testes, CI e Docker.
+
+## Próximos passos
+
+- Expiração e revogação de token.
+- Paginação do catálogo e dos pedidos.
+- Testes de concorrência na baixa de estoque.
